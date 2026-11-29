@@ -1,0 +1,16 @@
+{
+  "name": "ClassFiles LMS",
+  "short_name": "ClassFiles",
+  "description": "Simple mobile app for storing presentation files (PPT) and exercises.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#efe8ca",
+  "theme_color": "#9ea76b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
